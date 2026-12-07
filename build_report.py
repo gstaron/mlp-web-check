@@ -347,6 +347,7 @@ for g in grouped.values():
 rows.sort(key=lambda r: (r["priority"], r["cat"], -r["n_pages"], r["page"]))
 
 summary = {
+    "date": os.environ.get("REPORT_DATE") or __import__("datetime").date.today().isoformat(),
     "pages": len(pages),
     "internal_checked": len(checks),
     "external_checked": len(ext),

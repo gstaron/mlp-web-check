@@ -17,18 +17,17 @@ Kontrola byla připravena s pomocí AI asistenta Claude (Anthropic). Skripty i s
 
 ## Jak kontrolu zopakovat
 
-Potřeba: Python 3 s balíčky `requests`, `beautifulsoup4`, `openpyxl`.
+Potřeba: Python 3 s balíčky `requests`, `beautifulsoup4`, `openpyxl`, a `curl`.
 
 ```
-python3 crawler.py data              # stránky ze sitemapy + kontrola odkazů na mlp.cz (1 požadavek/s)
-python3 analyze.py data              # roztřídění nálezů
-python3 check_external.py data       # odkazy na cizí weby
-python3 recheck_external.py data     # 2. pokus pro nefunkční cizí odkazy
-./curl_verify.sh < data/ambiguous.txt > data/external3.tsv   # 3. pokus
-python3 check_listings.py data       # prázdné výpisy akcí
-python3 build_report.py data report
-python3 verify_suggestions.py data report && python3 build_report.py data report
-python3 make_docs.py report          # PREHLED.md + opravy.xlsx
+./weekly.sh     # úplná kontrola (~3 hodiny), aktualizuje PREHLED.md, report/ a vypíše souhrn změn
 ```
 
-`check_listings.py` čte seznam odkazů na výpisy akcí z `data/akce_links.json`, který vznikl během analýzy.
+Kontrola běží automaticky jednou týdně. Rychlé ověření jen dříve nalezených chyb (bez hledání nových):
+
+```
+python3 recheck.py data report
+python3 apply_recheck.py report data/recheck-RRRR-MM-DD.json
+python3 compare.py report/report.prev.json report/report.json report/zmeny.json
+python3 make_docs.py report
+```

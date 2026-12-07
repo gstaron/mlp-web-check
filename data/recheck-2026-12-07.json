@@ -1,0 +1,5034 @@
+{
+ "date": "2026-12-07",
+ "results": [
+  {
+   "row": 162,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/",
+   "href": "http://www.2fresh.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 197,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/akce/foodblogerka-vilemina/12234",
+   "href": "http://www.vilemininozatisi.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9839",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9839",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9841",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9841",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9843",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9843",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9845",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9845",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9847",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9847",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9849",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9849",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9851",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 16,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9851",
+   "href": "//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/705",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/705",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/705",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/705",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/707",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/707",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/707",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/707",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/709",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/709",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/709",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/709",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/711",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/711",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/711",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/711",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/713",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/713",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/713",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/713",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/715",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/715",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/715",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/715",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9823",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9823",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9823",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9823",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9825",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9825",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9825",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9825",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9827",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9827",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9827",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9827",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9829",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9829",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9829",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9829",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 12,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9831",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 13,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9831",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 14,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9831",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 15,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9831",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/eknihy",
+   "href": "/en/eknihy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/kariera",
+   "href": "/en/kariera",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici",
+   "href": "/en/kariera/dobrovolnici",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 69,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici",
+   "href": "https://www.mlp.cz/cz/o-knihovne/pro-skoly/bibliobus-oskar/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 111,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici",
+   "href": "https://dofe.cz/_",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici/pribehy-dobrovolniku/novinky",
+   "href": "/en/kariera/dobrovolnici/pribehy-dobrovolniku/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/kariera/informace-pro-uchazece",
+   "href": "/en/kariera/informace-pro-uchazece",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/kariera/stante-se-praktikantem",
+   "href": "/en/kariera/stante-se-praktikantem",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 19,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/kariera/stante-se-praktikantem",
+   "href": "personalni-vzdelavani@mlp.cz",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda",
+   "href": "/en/napoveda",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni",
+   "href": "/en/napoveda/bezhotovostni-placeni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/online-platba-pri-nakupu-vstupenek",
+   "href": "/en/napoveda/bezhotovostni-placeni/online-platba-pri-nakupu-vstupenek",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/penezni-zaloha",
+   "href": "/en/napoveda/bezhotovostni-placeni/penezni-zaloha",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/qr-kod-pro-platby",
+   "href": "/en/napoveda/bezhotovostni-placeni/qr-kod-pro-platby",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/samoobsluzna-pokladna",
+   "href": "/en/napoveda/bezhotovostni-placeni/samoobsluzna-pokladna",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 20,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/samoobsluzna-pokladna",
+   "href": "https://pobocky/kiosek-ccm/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz",
+   "href": "/en/napoveda/ctenarsky-prukaz",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/fyzicky-prukaz",
+   "href": "/en/napoveda/ctenarsky-prukaz/fyzicky-prukaz",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/prukaz-v-mobilni-penezence",
+   "href": "/en/napoveda/ctenarsky-prukaz/prukaz-v-mobilni-penezence",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/virtualni-prukaz",
+   "href": "/en/napoveda/ctenarsky-prukaz/virtualni-prukaz",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem",
+   "href": "/en/napoveda/jak-se-stat-ctenarem",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/bank-id",
+   "href": "/en/napoveda/jak-se-stat-ctenarem/bank-id",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/e-zapis",
+   "href": "/en/napoveda/jak-se-stat-ctenarem/e-zapis",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/edoklady-v-knihovne",
+   "href": "/en/napoveda/jak-se-stat-ctenarem/edoklady-v-knihovne",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/zapis-v-knihovne",
+   "href": "/en/napoveda/jak-se-stat-ctenarem/zapis-v-knihovne",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-si-objednat-knihu-k-nahlednuti",
+   "href": "/en/napoveda/jak-si-objednat-knihu-k-nahlednuti",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-zrusit-ctenarsky-ucet",
+   "href": "/en/napoveda/jak-zrusit-ctenarsky-ucet",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/knihovna-bez-obsluhy",
+   "href": "/en/napoveda/knihovna-bez-obsluhy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 17,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/napoveda/knihovna-bez-obsluhy",
+   "href": "https://napoveda/muj-ucet/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/muj-ucet",
+   "href": "/en/napoveda/muj-ucet",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/nastaveni-prezdivky",
+   "href": "/en/napoveda/nastaveni-prezdivky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/online-clenstvi",
+   "href": "/en/napoveda/online-clenstvi",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/poskozeni-nebo-ztrata-knihy",
+   "href": "/en/napoveda/poskozeni-nebo-ztrata-knihy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/povoleni-cookies",
+   "href": "/en/napoveda/povoleni-cookies",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/prodlouzeni-prukazu-online",
+   "href": "/en/napoveda/prodlouzeni-prukazu-online",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/prodlouzeni-vypujcky",
+   "href": "/en/napoveda/prodlouzeni-vypujcky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace",
+   "href": "/en/napoveda/rezervace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-spravovat-rezervaci",
+   "href": "/en/napoveda/rezervace/jak-spravovat-rezervaci",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-vytvorit-rezervaci",
+   "href": "/en/napoveda/rezervace/jak-vytvorit-rezervaci",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-vyzvednout-splnenou-rezervaci",
+   "href": "/en/napoveda/rezervace/jak-vyzvednout-splnenou-rezervaci",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/samoobsluzne-pujcovani",
+   "href": "/en/napoveda/samoobsluzne-pujcovani",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/samoobsluzne-vraceni",
+   "href": "/en/napoveda/samoobsluzne-vraceni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/vstup-do-knihovny-bez-obsluhy",
+   "href": "/en/napoveda/vstup-do-knihovny-bez-obsluhy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/napoveda/zmena-hesla",
+   "href": "/en/napoveda/zmena-hesla",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 154,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/100-let-znacky-odeon",
+   "href": "https://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/24/39639_24e94a0adc7874875b7a8f9ae3b9a945.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/7a/39640_7a31e94f31753da2c6578d8c004bbb2e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/2d/39641_2dbddbec98bc7aec9a42be948dec2e59.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/ca/39642_ca1250abc3083fafb01359bf75679236.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/ed/39643_ed954544af5d09130524cfdbc3619119.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/55/39644_551a05faa7be2c613835f4257a946162.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/16/39645_16b30f16fff4f06993fdbb31d01efb6e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/65/39639_652c82e4b47073f6d21d886dce687e8e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/92/39640_920f1a0276149c765c8b80f25f2c47c9.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/dc/39641_dc2bf268cefa398087c5dcd67abbf95c.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/bb/39642_bb621bfb68f2ed7f2f4573200fe095ab.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/fb/39643_fb78d8a22352473f143fdbbb155f93da.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/84/39644_84dff1f5f9d53a0ef273ad5715b779f5.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/59/39645_59986d1c4d80e45277f64a0e9af3b0f0.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 135,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/artoteka-open-call-2026",
+   "href": "https://www.mlp.cz/noRW_photodisplay/49/37881_4901c18184e617e132302ff5624e423f.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 100,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/novinky/co-ceka-knihovnu-v-roce-2026",
+   "href": "/cz/novinky/testujte-novy-web",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 21,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/co-si-o-knihovne-mysli-jeji-navstevnici",
+   "href": "https://pobocky/cerny-most/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 22,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/co-si-o-knihovne-mysli-jeji-navstevnici",
+   "href": "https://pobocky/rajska-zahrada",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 23,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/ctete-za-narodak",
+   "href": "https://www.mlp.cz/katalog/osoba/verne-jules/1190605,",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 24,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/ctveraci-z-brevnova-vystava-fotografii-very-pavly-dubske",
+   "href": "//OREL/pobocky/brevnov/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 18,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/den-dyslexie-2026",
+   "href": "//OREL/pobocky/ustredni-knihovna/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 136,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/deti-svetu-den-deti-jinak",
+   "href": "https://old.mlp.cz/noRW_photodisplay/02/38320_0269d866e8e122e1e79e75294149060e.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 136,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/deti-svetu-den-deti-jinak",
+   "href": "https://old.mlp.cz/noRW_photodisplay/68/38328_68f73eac0b4218fa62d100c92b09734d.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 136,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/deti-svetu-den-deti-jinak",
+   "href": "https://old.mlp.cz/noRW_photodisplay/d2/38330_d2165294b53df3b2e8359d08c3ae484e.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 136,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/deti-svetu-den-deti-jinak",
+   "href": "https://old.mlp.cz/noRW_photodisplay/42/38335_421a248801ccc9491d31de7a2c80ddc7.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 70,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/digitalizace-pokracuje-s-novym-skenerem",
+   "href": "http://www.mlp.cz/digitalizace",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 137,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-komunita",
+   "href": "https://www.mlp.cz/noRW_photodisplay/65/34606_65ea8a7117696440c166cef0b5758270.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 137,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-komunita",
+   "href": "https://www.mlp.cz/noRW_photodisplay/94/34608_943373345bb5ae45b9c29a10cd1c219e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 137,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-komunita",
+   "href": "https://www.mlp.cz/noRW_photodisplay/48/34607_48453ebccdb06947f13897dbc93c211d.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 137,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-komunita",
+   "href": "https://www.mlp.cz/noRW_photodisplay/3f/34611_3f9d32548ae1b20e1bcad370a65d34d6.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 137,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-komunita",
+   "href": "https://www.mlp.cz/noRW_photodisplay/cf/34605_cfc1ab820e11d45ccffb3b71982bfec9.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 71,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-na-mezinarodnim-poli",
+   "href": "https://www.mlp.cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-a-filmove-oddeleni/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 25,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-uvadi-dokumentarni-filmy-zadarmo",
+   "href": "https://afo.cz/ ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 26,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-uvadi-dokumentarni-filmy-zadarmo",
+   "href": "https://www.mlp.cz/cz/akce/kinedok-jakepak-souziti-sakra/10142 ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 27,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/divadelni-filmove-oddeleni-uvadi-dokumentarni-filmy-zadarmo",
+   "href": "https://www.mlp.cz/cz/akce/afo-v-pasti-kliknutim/9939 ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 18,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/divadlo-rise-loutek-znovu-otevrelo",
+   "href": "//OREL/pobocky/ustredni-knihovna/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 28,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/divadlo-vzdelavani-popularizace-od-zari-zase-zaciname",
+   "href": ":%20https:/teatrologie.cz/aktuality/symposium-k-260-letum-existence-barokniho-divadla-v-ceskem-krumlove-program/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 138,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/do-cerneho-26-ledna-2026-v-ustredni-knihovne",
+   "href": "https://www.mlp.cz/noRW_photodisplay/c0/40049_c09f3cb63710d6f65c0b1d90d2e6e16e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 29,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/doucovani-anglictiny-na-proseku",
+   "href": "//OREL/pobocky/prosek/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 30,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/dve-vyroci-master-puppets-david-gilmour",
+   "href": "https://www.mlp.cz/katalog/osoba/pink-floyd-hudebni-skupina/1230664 ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 154,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/edicni-plan-e-knihovny-podzimzima-2026",
+   "href": "https://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 163,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/edicni-plan-e-knihovny-podzimzima-2026",
+   "href": "http://e-knihovny.cz",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 112,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/novinky/elvis-presley",
+   "href": "https://commons.wikimedia.org/wiki/File:Elvis-nixon_",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/d7/37593_d7c4955a2be8097435a651e45773a770.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/78/37588_78628c59b6afc99b53fbdec8129b9e06.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/59/37587_59dcea1c9810b4fecf4acbb7432df7c3.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/1f/37590_1fb567043ceed7e80c6eee7e6082abc7.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/4a/37589_4a2c636dd0b65857731c30b548734c53.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 139,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/eric-clapton",
+   "href": "https://www.mlp.cz/noRW_photodisplay/ec/37592_ecb5fae427c7093452948a6e31ea0b36.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/17/36795_176be20982468f00de6d4f2ed58750f2.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/93/36803_9393a80c1280efc5d9f3db8022a8ab3a.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/ad/36802_ad0d81cf6f71e30c7a86680d8770bc1f.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/32/36799_32aec69918da0bdf4e8a97c6bf2aec35.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/65/36796_65b31458b33b2ed554f5fdd636812bea.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/7c/36798_7cf41c0a5e960795c8414b09653299a2.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/ab/36797_abbf18b06845233d68f9c6476b72f137.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 140,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/francouzske-fikce-myslenky",
+   "href": "https://www.mlp.cz/noRW_photodisplay/4a/36794_4a2f9ef40cc21f6305342468e284f672.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 141,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/hudebni-novinky-leden-2025-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/7d/36565_7d97b2283f8148e65172ad0dd2849c96.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 141,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/hudebni-novinky-leden-2025-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/74/36567_74961fbf93f9186af9cb6a082fe8356d.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 141,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/hudebni-novinky-leden-2025-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/f9/36566_f9cfd9314cc594504158c28d8842e94f.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 31,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/hudebni-novinky-zari-2026",
+   "href": "//OREL/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 101,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/novinky/jak-mame-zavreno-v-roce-2026",
+   "href": "https://www.mlp.cz/cz/novinky/pobocka-dejvice-uzavrena-v-sobotu-2-5-2026",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 102,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/novinky/jak-mame-zavreno-v-roce-2026",
+   "href": "https://www.mlp.cz/cz/novinky/pobocka-luziny-uzavrena-od-4-5-do-16-5-2026",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 17,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/jak-pouzivat-knihovnu-bez-obsluhy",
+   "href": "https://napoveda/muj-ucet/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 32,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/jan-laichter-nakladatel-na-ktereho-bychom-nemeli-zapomenout",
+   "href": "https://katalog/titul/o-umlcene-kulturni-epose/4627510",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 33,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/jan-laichter-nakladatel-na-ktereho-bychom-nemeli-zapomenout",
+   "href": "https://z/katalog/titul/myslenky-bozeny-nemcove/132523",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 34,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/jan-laichter-nakladatel-na-ktereho-bychom-nemeli-zapomenout",
+   "href": "https://z/katalog/titul/nakladatel-jan-laichter/2010581",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 142,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/jan-lukavec-jizni-mesto-2061",
+   "href": "https://www.mlp.cz/noRW_photodisplay/28/28709_287afd7c0b1cd3b1454b841a329cc3ef.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 35,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/kamil-lhotak-obdivovatel-dopravnich-prostredku",
+   "href": "https://z/katalog/titul/4583196",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 36,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/knihovna-na-veletrzich-i-jako-hostitel-festivalu",
+   "href": " /akce/vsechny-akce?field_event_type_target_id=11&nid_entityreference_filter=571&field_event_instance_time_range_value=2026-03-12&field_event_instance_time_range_value_1=2026-03-19&field_event_audience_value=0",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 213,
+   "cat": "listing_empty",
+   "page": "https://www.mlp.cz/cz/novinky/knihovna-na-veletrzich-i-jako-hostitel-festivalu",
+   "href": "https://www.mlp.cz/akce/vsechny-akce?field_event_type_target_id=11&nid_entityreference_filter=571&field_event_instance_time_range_value=2026-03-12&field_event_instance_time_range_value_1=2026-03-19&field_event_audience_value=0",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 37,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/knihovna-na-vlnach-ales-kuda",
+   "href": "https://Závislost%20je%20jen%20jedna%20s%20adiktologem",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 164,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/knihovna-na-vlnach-multizanrovy-festival-probiha-do-16-7-2026",
+   "href": "https://martinastara.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 0,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/novinky/kulturni-program-na-cerven-2026",
+   "href": "https://www.mlp.cz/sites/mlp.cz/files/2026-05/kino_petriny_cerven_2026.pdf",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 38,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/loutky-na-scenu",
+   "href": "https://www.riseloutek.cz/ ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 143,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/mami-tati-dejou-se-veci-2025",
+   "href": "https://old.mlp.cz/noRW_photodisplay/f2/38429_f24d5e23a8b3b9dcce8deb327569567f.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 143,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/mami-tati-dejou-se-veci-2025",
+   "href": "https://old.mlp.cz/noRW_photodisplay/86/38430_860e4f74608382339681d4671a5b2ae8.png",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 143,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/mami-tati-dejou-se-veci-2025",
+   "href": "https://old.mlp.cz/noRW_photodisplay/35/38431_358aee991ea60749efa902d51cc2e845.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 113,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/novinky/marianska-listovani-zdenek-jurasek",
+   "href": "https://www.youtube.com/@mestskaknihovnavpraze",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 155,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/more-k-mori",
+   "href": "https://www.e-knihovna.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 39,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/na-hlavu-2026-se-kona-v-ustredni-knihovne-od-6-do-8-brezna",
+   "href": " /cz/ticketing/12558",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 72,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/nabity-podzim-s-divadelnim-filmovym-oddelenim",
+   "href": "http://www.mlp.cz/divadleni",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 17,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/navod-na-knihovnu-bez-obsluhy",
+   "href": "https://napoveda/muj-ucet/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 73,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/novinky-z-artoteky-leden-2025-0",
+   "href": "/titul/5005648",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 144,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/novinky-z-artoteky-leden-2025-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/82/36634_82a3e526e02b1152b5664004fd46a38e.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 40,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/novinky-z-artoteky-leden-2026",
+   "href": " /katalog/titul/zapad-slnka/504729",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 1,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/novinky/o-knihovnickou-sovu-2025",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=240ff837cc0d6d76a2bec920cd1f2d7c&id=2978&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 41,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/prazske-kolonky-ctvrt-pod-velkym-mostem",
+   "href": "https://o-knihovne/sluzby/specializovana-oddeleni/pragensia",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/23/36719_2382e5436ca6edc376c9ac26c6c9c0d9.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/c8/36730_c89c189863edb76e04bbdfd692b509f5.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/53/36731_53313026d5a4275ece66cb86574763de.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/b4/36732_b47ea485d2b4b7e60fe007ab34dba0ca.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/4c/36733_4c1849bb3b29bb569fd1ee3320312bb7.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/8a/36734_8a84b504d31b749e7e3516219da1fb30.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/b1/36735_b11aaa04559727839f1ce453939dd6c6.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/59/36736_59174aec899555fd70855db185a1aebe.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/8c/36737_8c6e0cac9c1ed22b79e1aca69ea8c2fd.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 145,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/prazsky-rezidencni-program-2015-2025",
+   "href": "https://www.mlp.cz/noRW_photodisplay/b5/36844_b585ef6a095335675476912428bb0125.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 53,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/pressreader-nove-dostupny-i-z-domova",
+   "href": "http://l.mlp.cz/pressreader",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 42,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/pripravny-kurz-k-prijimacim-zkouskam-pro-budouci-devataky",
+   "href": "//OREL/pobocky/korunni/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 74,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/prochazky-prahou-vystava-obrazu-jitky-vackove",
+   "href": "/poocky/korunni/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 2,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/novinky/prodluzujeme-zapis-zdarma-pro-obcany-ukrajiny-0",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=c329a96b0817c62f26678fc4f43f8743&id=2729&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 75,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/prodluzujeme-zapis-zdarma-pro-obcany-ukrajiny-0",
+   "href": "http://www.mlp.cz/ukrajina",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 54,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach",
+   "href": "https://old.mlp.cz/pobocky/luziny/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 55,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach",
+   "href": "https://old.mlp.cz/pobocky/stodulky/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 66,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/registrace-do-knihovny-online-pomoci-bank-id",
+   "href": "/moje-knihovna/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 76,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/rok-2025-dostupnejsi-pobocky-i-digitalni-gramotnost",
+   "href": "/o-knihovne/online/mobilni-aplikace/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 43,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/rok-slovenske-hudby-2026-oslava-slovenske-hudebni-kultury",
+   "href": " www.hc.sk",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 146,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/rozhovor-vera-rysava-daniela-jelinkova",
+   "href": "https://www.mlp.cz/noRW_photodisplay/03/28661_03efc465ef0589342d81bc4333b5625a.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 165,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/rozhovor-vera-rysava-daniela-jelinkova",
+   "href": "https://prahatv.eu/zpravy/praha/praha-11/17961/mestska-knihovna-opatov-oslavila-40-narozeniny",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 56,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/barrandov/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 57,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/luziny/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 58,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/ustredni-knihovna/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 59,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/velky-mlyn/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 60,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/kiosek-ccm/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 61,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/kiosek-dbk/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 62,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne",
+   "href": "https://demo.mlp.cz/pobocky/kiosek-chodov/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 44,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/s-baterkou-pod-perinou-edicni-plan-e-knihovny-na-jaroleto-2026",
+   "href": "https://katalog/osoba/stevenson-robert-louis/1189612?a_filter%5Bformat%5D%5Beq%5D=e-kniha&a_sort=rok",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 154,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/s-baterkou-pod-perinou-edicni-plan-e-knihovny-na-jaroleto-2026",
+   "href": "https://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 198,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/novinky/seminkovna-na-cibulce",
+   "href": "http://www.seminkovny.com/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 45,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/strom-splnenych-prani-2026",
+   "href": "https://www.dejmedetemsanci.cz/ ",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 155,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/studujte-v-knihovne",
+   "href": "https://www.e-knihovna.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 166,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/teatrologicka-spolecnost-slavi-uspechy",
+   "href": "http://rvs.paleontologie.cz/",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 154,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/troji-ohlednuti-za-tzv-sestatricatniky",
+   "href": "https://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 103,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/novinky/tyden-17-sdilena-krajina",
+   "href": "https://www.mlp.cz/cz/novinky/hrnkobrani-na-korunni-swap-hrnecku",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 109,
+   "cat": "event",
+   "page": "https://www.mlp.cz/cz/novinky/tyden-pro-knihovnydigital",
+   "href": "https://www.mlp.cz/cz/akce/knihovna-jinak-virtualni-prochazka/12962",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 77,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/ustredni-knihovna-ma-vikendovy-provoz",
+   "href": "/napoveda/bezhotovostni-placeni-za-sluzby/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 147,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/ustredni-knihovna-ma-vikendovy-provoz",
+   "href": "https://www.mlp.cz/noRW_photodisplay/9a/38723_9a26f20c6ce037fb0232796bf5112c76.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 147,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/ustredni-knihovna-ma-vikendovy-provoz",
+   "href": "https://www.mlp.cz/noRW_photodisplay/7b/38725_7b32005047fc6f63e038cc31fcbd9aad.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 78,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/visiolibrum-umeni-ve-virtualni-galerii",
+   "href": "https://www.mlp.cz/o-knihovne/sluzby/virtualni-realita/kam-na-vr/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 114,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/novinky/visiolibrum-umeni-ve-virtualni-galerii",
+   "href": "https://commons.wikimedia.org/wiki/File:VR-AR-XR_Headset_3.jpg",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 148,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/visiolibrum-umeni-ve-virtualni-galerii",
+   "href": "https://www.mlp.cz/noRW_photodisplay/33/37514_338a04f7efaf095a8341595b5a7ddd15.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 148,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/visiolibrum-umeni-ve-virtualni-galerii",
+   "href": "https://www.mlp.cz/noRW_photodisplay/58/37516_580b1a69081fd72a6bf1806ad82a9bd9.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 148,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/visiolibrum-umeni-ve-virtualni-galerii",
+   "href": "https://www.mlp.cz/noRW_photodisplay/6e/37518_6e95bd176d69d17d1af8a6e3d9bc757c.png",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 46,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/novinky/vymena-pokojovek",
+   "href": "https://pobocky/barrandov/",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 149,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/novinky/vyplati-se-knihovna",
+   "href": "https://old.mlp.cz/noRW_photodisplay/f7/17514_f7995706ecd8a5a2cec9a030703878d6.jpg",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 3,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/novinky/zapis-do-knihovny-zdarma-pro-obcany-ukrajiny",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=d18f2321fe2054e3c2ee8ab541f45493&id=2607&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 167,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/novinky/zazit-mesto-jinak-2026-sousedske-slavnosti-na-nasich-pobockach",
+   "href": "https://zazitmestojinak.cz/",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 108,
+   "cat": "catalog",
+   "page": "https://www.mlp.cz/cz/novinky/zle-roky-prazske-dopravy",
+   "href": "/davka/NFW_WPRAG_NOVINKY_05_25?p=#/c_s_ol=espQCId-eq:%20NFW_WPRAG_NOVINKY_05_25",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 79,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/novinky/zvyseni-poplatku-za-dopis",
+   "href": "/napoveda/ctenarske-konto-muj-ucet/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne",
+   "href": "/en/o-knihovne",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/knihovni-rad",
+   "href": "/en/o-knihovne/knihovni-rad",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/knihovni-rad/novinky",
+   "href": "/en/o-knihovne/knihovni-rad/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/kontakty",
+   "href": "/en/o-knihovne/kontakty",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/kontakty/dulezite-kontakty",
+   "href": "/en/o-knihovne/kontakty/dulezite-kontakty",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/partneri",
+   "href": "/en/o-knihovne/partneri",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 168,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/partneri",
+   "href": "http://www.ppas.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2020",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2020",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2021",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2021",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2022",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2022",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2023",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2023",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2024",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2024",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2025",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2025",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 4,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2026",
+   "href": "/sites/mlp.cz/files/2026-02/konference-predstavuje-knihovny-jako-mista-digitalniho-vzdelavani.pdf",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2026",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2026",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 80,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "href": "/cz/o-knihovne/cisla-dokumenty-povinne-informace/vyrocni-zpravy/vyrocni-zprava-2014/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 115,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "href": "https://issuu.com/home/published/athene_2019",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 116,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "href": "https://issuu.com/home/published/athene_2017_digi",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/dokumenty-pro-ctenare",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/dokumenty-pro-ctenare",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/nabidka-nepotrebneho-moviteho-majetku",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/nabidka-nepotrebneho-moviteho-majetku",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/ochrana-osobnich-udaju",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/ochrana-osobnich-udaju",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 81,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/ochrana-osobnich-udaju",
+   "href": "https://www.mlp.cz/moje-knihovna/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 82,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/ochrana-osobnich-udaju",
+   "href": "/o-knihovne/cisla-dokumenty-povinne-informace/povinne-dostupne-informace/cookies/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/oznameni-protipravniho-jednani",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/oznameni-protipravniho-jednani",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/poskytovani-informaci",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/poskytovani-informaci",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/cookies",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/cookies",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/ostatni",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/ostatni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/prohlaseni-o-pristupnosti",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/prohlaseni-o-pristupnosti",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/verejne-zakazky",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/verejne-zakazky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/zrizovaci-listina",
+   "href": "/en/o-knihovne/povinne-informace-dokumenty/zrizovaci-listina",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-vytisky",
+   "href": "/en/o-knihovne/povinne-vytisky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 47,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-vytisky",
+   "href": "//OREL/User/rehakj/01_DRAMATURGIE%20WEB%20VÁLKA/2026/09_ZÁŘÍ/Povinný%20výtisk/nakup@mlp.cz",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "/en/o-knihovne/praha-mesto-literatury",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 63,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "http://wwwbeta.mlp.cz/cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 117,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/o-projektu/kreativni-mesta-literatury-unesco/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 118,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/aktivity/rezidencni-pobyty/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 119,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/aktivity/basnirka-mesta-prahy/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 120,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/aktivity/doteky-svetove-literatury/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 121,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/udalosti/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 122,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/aktivity/knihy-z-prahy/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 123,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "href": "https://www.prahamestoliteratury.cz/cz/",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/pro-media",
+   "href": "/en/o-knihovne/pro-media",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/pronajem-salu",
+   "href": "/en/o-knihovne/pronajem-salu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/prvni-verejna-knihovna-v-praze",
+   "href": "/en/o-knihovne/prvni-verejna-knihovna-v-praze",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby",
+   "href": "/en/o-knihovne/sluzby",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online",
+   "href": "/en/o-knihovne/sluzby-online",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/kultura-online/online-akce",
+   "href": "/en/o-knihovne/sluzby-online/kultura-online/online-akce",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/kultura-online/soundcloud",
+   "href": "/en/o-knihovne/sluzby-online/kultura-online/soundcloud",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/mobilni-aplikace",
+   "href": "/en/o-knihovne/sluzby-online/mobilni-aplikace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/oborove-databaze",
+   "href": "/en/o-knihovne/sluzby-online/oborove-databaze",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/knihovnycz",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny/knihovnycz",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/kultura-vzdelava-spojuje",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny/kultura-vzdelava-spojuje",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/mistni-knihovny-v-praze",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny/mistni-knihovny-v-praze",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny/projekt-central",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 169,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central",
+   "href": "https://aleph.nkp.cz/F/?func=file&file_name=base-list",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 170,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central",
+   "href": "http://aleph.nkp.cz/web/z3950_cze.htm",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/roi-vyplati-se-knihovna",
+   "href": "/en/o-knihovne/sluzby-pro-knihovny/roi-vyplati-se-knihovna",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny",
+   "href": "/en/o-knihovne/sluzby-pro-obcany-ukrajiny",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny/novinky",
+   "href": "/en/o-knihovne/sluzby-pro-obcany-ukrajiny/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny/poslugi-dlya-gromadyan-ukraini",
+   "href": "/en/o-knihovne/sluzby-pro-obcany-ukrajiny/poslugi-dlya-gromadyan-ukraini",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly",
+   "href": "/en/o-knihovne/sluzby-pro-skoly",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/bibliobus-oskar",
+   "href": "/en/o-knihovne/sluzby-pro-skoly/bibliobus-oskar",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/lekce-pro-skoly",
+   "href": "/en/o-knihovne/sluzby-pro-skoly/lekce-pro-skoly",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/noc-s-andersenem",
+   "href": "/en/o-knihovne/sluzby-pro-skoly/noc-s-andersenem",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/novinky",
+   "href": "/en/o-knihovne/sluzby-pro-skoly/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/cenik-sluzeb",
+   "href": "/en/o-knihovne/sluzby/cenik-sluzeb",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/digitalizace-na-zakazku",
+   "href": "/en/o-knihovne/sluzby/digitalizace-na-zakazku",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje",
+   "href": "/en/o-knihovne/sluzby/e-zdroje",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 53,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach",
+   "href": "http://l.mlp.cz/pressreader",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/digitalni-knihovna-kramerius",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/digitalni-knihovna-kramerius",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/digitalni-knihovny",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/digitalni-knihovny",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/e-knihy",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/e-knihy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 156,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/e-knihy",
+   "href": "http://www.e-knihovna.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/hudba",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/hudba",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 53,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy",
+   "href": "http://l.mlp.cz/pressreader",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/webove-knihy",
+   "href": "/en/o-knihovne/sluzby/e-zdroje/webove-knihy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 171,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/webove-knihy",
+   "href": "http://e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/filmy",
+   "href": "/en/o-knihovne/sluzby/filmy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/hudba",
+   "href": "/en/o-knihovne/sluzby/hudba",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/internet-v-knihovne",
+   "href": "/en/o-knihovne/sluzby/internet-v-knihovne",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/kiosky",
+   "href": "/en/o-knihovne/sluzby/kiosky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/desatero-komunikace",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/desatero-komunikace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 157,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/desatero-komunikace",
+   "href": "http://www.kr-olomoucky.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/nabidka-z-fondu",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/nabidka-z-fondu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 124,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.parkinson-cz.net/forum3/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 172,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.autistik.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 173,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.uzps.cz",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 174,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.domovdana.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 175,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.mameotevreno.cz/html/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 176,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.parity.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 177,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.simp.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 199,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.praha.apla.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 200,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.dicre.ic.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 201,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://strom.kbx.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 202,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "href": "http://www.ratolest.wz.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/desatero-komunikace",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/desatero-komunikace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 157,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/desatero-komunikace",
+   "href": "http://www.kr-olomoucky.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 64,
+   "cat": "old_domain",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu",
+   "href": "https://demo.mlp.cz/katalog/davka/NFW_POHYB_HANDICAP?p=#/c_s_ol=espQCId-eq:NFW_POHYB_HANDICAP",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 178,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "href": "http://www.osboruvka.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 179,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "href": "http://www.fragilnix.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 180,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "href": "http://www.antee.cz/klubkolecko/index.php?nid=8233&lid=CS&oid=1551245",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/sluzby",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/sluzby",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/desatero-komunikace",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/desatero-komunikace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/nabidka-z-fondu",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/nabidka-z-fondu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 48,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/nabidka-z-fondu",
+   "href": "https://katalog/davka/NFW-HAN-SLU-P-FIL-CES-DOS#/c_s_ol=espQCId-eq:NFW-HAN-SLU-P-FIL-CES-DOS-amp:navigation-eq:+ngeneric7:%5E\"D\"$n$",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 110,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.lorm.cz/cs/lorm/aktuality.php",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 125,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.okamzik.cz/main/okamzik/VIA/index.html",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 181,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.ticho.cz/osoba.php?xtem=&key=8",
+   "page_status": 200,
+   "target_status": 500,
+   "state": "still_broken"
+  },
+  {
+   "row": 182,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.jablickodetem.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 183,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.neslysici.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 184,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://sk.olympia.sweb.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 185,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.tamtam-praha.cz/index.php",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 203,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.amkn-cz.estranky.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 204,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.frpsp.cz/cs-CZ/uvod.html",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 205,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "href": "http://www.ipsknpraha.estranky.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/sluzby",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/sluzby",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/desatero-komunikace",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/desatero-komunikace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/nabidka-z-fondu",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/nabidka-z-fondu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/novinky",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 110,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://www.lorm.cz/cs/lorm/aktuality.php",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 126,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://www.ktn.cz/index",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 127,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://www.spektravox.cz/cs/zrakove-vady",
+   "page_status": 200,
+   "target_status": 429,
+   "state": "still_broken"
+  },
+  {
+   "row": 128,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://www.volny.cz/timsel/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 186,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://szp.diakoniecce.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 187,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://divadloverva.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 206,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "href": "http://www.asociacerodicu.estranky.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/sluzby",
+   "href": "/en/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/sluzby",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy",
+   "href": "/en/o-knihovne/sluzby/knihy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 158,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy",
+   "href": "http://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci",
+   "href": "/en/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/ctenari-ctenarum",
+   "href": "/en/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/ctenari-ctenarum",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/knihy-pro-knihovnu",
+   "href": "/en/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/knihy-pro-knihovnu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/vymeny-vyprodeje",
+   "href": "/en/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/vymeny-vyprodeje",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/metropolitni-knihovna",
+   "href": "/en/o-knihovne/sluzby/metropolitni-knihovna",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/meziknihovni-vypujcni-sluzba",
+   "href": "/en/o-knihovne/sluzby/meziknihovni-vypujcni-sluzba",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/obrazy",
+   "href": "/en/o-knihovne/sluzby/obrazy",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory",
+   "href": "/en/o-knihovne/sluzby/pro-seniory",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/donaskova-sluzba-pro-seniory",
+   "href": "/en/o-knihovne/sluzby/pro-seniory/donaskova-sluzba-pro-seniory",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/knihdokaps-ctecky-pro-seniory",
+   "href": "/en/o-knihovne/sluzby/pro-seniory/knihdokaps-ctecky-pro-seniory",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 156,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/knihdokaps-ctecky-pro-seniory",
+   "href": "http://www.e-knihovna.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/pomahame-s-chytrymi-technologiemi",
+   "href": "/en/o-knihovne/sluzby/pro-seniory/pomahame-s-chytrymi-technologiemi",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/ptejte-se-knihovny",
+   "href": "/en/o-knihovne/sluzby/ptejte-se-knihovny",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/reserse",
+   "href": "/en/o-knihovne/sluzby/reserse",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/artoteka",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 214,
+   "cat": "listing_empty",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka",
+   "href": "https://www.mlp.cz/cz/akce?field_event_type_target_id=21&nid_entityreference_filter=549&field_event_instance_time_range_value=",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/artoteka/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/pravidla-pujcovani",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/artoteka/pravidla-pujcovani",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 188,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.imdb.cz",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 189,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "href": "http://web.nfa.cz/CeskyHranyFilm/cz/obsah/index.html",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 207,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "href": "http://db.divadelni-ustav.cz/default.aspx",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/dvd",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/dvd",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/nabidka",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/nabidka",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/rarity-ve-fondu",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/rarity-ve-fondu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 129,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.ceskyhudebnislovnik.cz/slovnik/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 130,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.czech-music.net/cs",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 131,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.muzikus.cz/casopis-harmonie/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 132,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.lib.cas.cz/publikacni-cinnost/prehled-casopisu-vydavanych-v-av-cr/hudebni-veda/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 133,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.nm.cz/publikace/publikace-detail.php?id=16",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 190,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://mus.jib.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 191,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.rozhlas.cz/d-dur/portal/",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 192,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://koncertyvpraze.cz/",
+   "page_status": 200,
+   "target_status": "ProxyError",
+   "state": "still_broken"
+  },
+  {
+   "row": 193,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.cenyandel.cz/",
+   "page_status": 200,
+   "target_status": 200,
+   "state": "fixed_target_works"
+  },
+  {
+   "row": 194,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://hudebnirozhledy.scena.cz/www/index.php",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 208,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.jmw.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 209,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://katif.nkp.cz/KatalogyHudba.aspx?katkey=061KHI",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 210,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://classicfm.lidovky.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 211,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.obecni-dum.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 212,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "href": "http://www.pkf.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/historie-hudebniho-oddeleni",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/historie-hudebniho-oddeleni",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/hudebni-e-zdroje",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/hudebni-e-zdroje",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 195,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/hudebni-e-zdroje",
+   "href": "https://shibboleth2sp.sams.oup.com/Shibboleth.sso/Login?entityID=https://gryf.mlp.cz/idp/shibboleth&target=https%3A%2F%2Fshibboleth2sp.sams.oup.com/shib%3Fdest=http://www.oxfordmusiconline.com/SHIBBOLETH?dest=%2F",
+   "page_status": 200,
+   "target_status": 525,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/opery-balety-noty",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/opery-balety-noty",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/prehravace-cd-dvd",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/prehravace-cd-dvd",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/ukulele-domu",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/ukulele-domu",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/informacni-stredisko",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/informacni-stredisko",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/kino-mkp",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/kino-mkp",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 134,
+   "cat": "external_404",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/kino-mkp",
+   "href": "http://www.acfk.cz/homepage/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/nabidka",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/nabidka",
+   "page_status": null,
+   "state": "page_gone"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/porady",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/porady",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 158,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace",
+   "href": "http://www.e-knihovna.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/narodni-plan-obnovy-2025",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/narodni-plan-obnovy-2025",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 83,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "href": "https://www.mlp.cz/o-knihovne/sluzby/specializovana-oddeleni/vzacne-tisky/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 84,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "href": "https://www.mlp.cz/o-knihovne/sluzby/specializovana-oddeleni/digitalizace/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 150,
+   "cat": "image",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "href": "https://www.mlp.cz/noRW_photodisplay/8b/19939_8bb9623c13ae61c3a2800d8d76cc365f.png",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/historie",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/historie",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/podrobne",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/podrobne",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez/novinky",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/pragensia",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 85,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia",
+   "href": "/sluzby/internet-v-knihovne/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/digitalizovany-orientacni-plan-prahy-z-r-1938",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/pragensia/digitalizovany-orientacni-plan-prahy-z-r-1938",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/novinky",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/pragensia/novinky",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/virtualni-mapova-sbirka",
+   "href": "/en/o-knihovne/sluzby/specializovana-oddeleni/pragensia/virtualni-mapova-sbirka",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 5,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/virtualni-realita",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=942919db16d9e0e0a8c5285e71db6b5e&id=2877&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 6,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/virtualni-realita",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=d3b0892de135042a0eb6271ccd591fb0&id=2879&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 7,
+   "cat": "document",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/virtualni-realita",
+   "href": "https://www.mlp.cz/cz/dokumenty/?act=get&check=ad419c211e22c6c98662156951178d6a&id=2880&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/virtualni-realita",
+   "href": "/en/o-knihovne/sluzby/virtualni-realita",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 99,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/bohnice",
+   "href": "/novinky/vymena-rostlin-swap",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 104,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/bohnice",
+   "href": "/novinky/doucovani-v-bohnicich",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 105,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/brusnice-vzacne-tisky",
+   "href": "/novinky/vzacne-tisky-podrobne-informace",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 159,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/pobocky/brusnice-vzacne-tisky",
+   "href": "https://www.ppas.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 99,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/dejvice",
+   "href": "/novinky/vymena-rostlin-swap",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 160,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/pobocky/hloubetin",
+   "href": "https://www.h55.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 161,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/cz/pobocky/hloubetin",
+   "href": "//www.h55.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 86,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/pobocky/kobylisy",
+   "href": "https://www.mlp.cz/cz/akce/e35333-vysivani/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 99,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/kobylisy",
+   "href": "/novinky/vymena-rostlin-swap",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 99,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/ladvi",
+   "href": "/novinky/vymena-rostlin-swap",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 196,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/cz/pobocky/malesice",
+   "href": "http://www.bdmalesice.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 106,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/modrany",
+   "href": "/novinky/doucovani-v-knihovne-zabavne-zdarma",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 49,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/cz/pobocky/petriny",
+   "href": "/o-knihovne/sluzby/specializovana-oddeleni/artoteka/,které",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 99,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/prosek",
+   "href": "/novinky/vymena-rostlin-swap",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 107,
+   "cat": "unpublished",
+   "page": "https://www.mlp.cz/cz/pobocky/skolska",
+   "href": "/novinky/knihobudka",
+   "page_status": 200,
+   "target_status": 403,
+   "state": "still_broken"
+  },
+  {
+   "row": 87,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/cz/pobocky/vysocany",
+   "href": "/o-knihovne/sluzby/internet-v-knihovne/¨",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/about-library",
+   "href": "/cz/about-library",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/about-library/idiom",
+   "href": "/cz/about-library/idiom",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 88,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/about-library/idiom",
+   "href": "/en/branches/central-library/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/about-library/library-rules",
+   "href": "/cz/about-library/library-rules",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 151,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/novinky/central-library-open-weekends",
+   "href": "https://www.mlp.cz/noRW_photodisplay/9a/38723_9a26f20c6ce037fb0232796bf5112c76.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 151,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/novinky/central-library-open-weekends",
+   "href": "https://www.mlp.cz/noRW_photodisplay/7b/38725_7b32005047fc6f63e038cc31fcbd9aad.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 67,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/novinky/we-are-increasing-letter-charges-0",
+   "href": "https://www.mlp.cz/en/about-us/library-rules/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 89,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/novinky/we-are-increasing-letter-charges-0",
+   "href": "https://www.mlp.cz/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 152,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/novinky/year-2025-more-accessible-branches-and-digital-literacy-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/a0/36506_a0112fae7d18ebe0276e5d101c3c626d.png",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 152,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/novinky/year-2025-more-accessible-branches-and-digital-literacy-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/08/36508_0891945d1ad221085d361a34b10fab48.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 152,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/novinky/year-2025-more-accessible-branches-and-digital-literacy-0",
+   "href": "https://www.mlp.cz/noRW_photodisplay/b4/36509_b409d3a8321794456533abf70f23949d.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/online-catalog",
+   "href": "/cz/online-catalog",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 90,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/brusnice-vzacne-tisky",
+   "href": "https://www.mlp.cz/cz/pobocky/brusnice-vzacne-tisky/novinky/1146-podrobne-informace/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 159,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/en/pobocky/brusnice-vzacne-tisky",
+   "href": "https://www.ppas.cz/",
+   "page_status": 200,
+   "target_status": "ConnectionError",
+   "state": "still_broken"
+  },
+  {
+   "row": 91,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/central-library",
+   "href": "http://www.mlp.cz/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 92,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/central-library",
+   "href": "https://www.mlp.cz/en/events-and-news/1416-idiom/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 160,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/en/pobocky/hloubetin",
+   "href": "https://www.h55.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 161,
+   "cat": "external_dead",
+   "page": "https://www.mlp.cz/en/pobocky/hloubetin",
+   "href": "//www.h55.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 8,
+   "cat": "document",
+   "page": "https://www.mlp.cz/en/pobocky/jezerka",
+   "href": "/cz/dokumenty/?act=get&check=ea7a085858d1d2daf5dd56a64d82d2a4&id=2504&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 9,
+   "cat": "document",
+   "page": "https://www.mlp.cz/en/pobocky/jezerka",
+   "href": "/cz/dokumenty/?act=get&check=45f0cb73bbcee6df92a51135dbc4a8db&id=2765&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 93,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/jezerka",
+   "href": "https://www.mlp.cz/cz/o-knihovne/cisla-dokumenty-povinne-informace/ochrana-osobnich-udaju/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 196,
+   "cat": "external_http",
+   "page": "https://www.mlp.cz/en/pobocky/malesice",
+   "href": "http://www.bdmalesice.cz/",
+   "page_status": 200,
+   "target_status": "SSLError",
+   "state": "still_broken"
+  },
+  {
+   "row": 10,
+   "cat": "document",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "/cz/dokumenty/?act=get&check=6037e7b126d2b6645c4b9e154155003f&id=707&noinc=1",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 50,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "tel:+",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 51,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "mailto:",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 52,
+   "cat": "malformed",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "/cz/projekty/akce/knihy-v-pohybu/.(only",
+   "page_status": 200,
+   "state": "still_broken"
+  },
+  {
+   "row": 94,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "http://www.mlp.cz/en/branches-and-contacts/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 95,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "/cz/kontakty/bibliobus/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 96,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "/cz/o-knihovne/knihovnam-v-praze/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 97,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/pobocky/mobile-library",
+   "href": "http://www.mlp.cz/en/branches-and-contacts/book-bus/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services",
+   "href": "/cz/services",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/digitisation-demand",
+   "href": "/cz/services/digitisation-demand",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/how-become-member",
+   "href": "/cz/services/how-become-member",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/how-become-member/online-membership",
+   "href": "/cz/services/how-become-member/online-membership",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 65,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/how-become-member/online-membership",
+   "href": "/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 66,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/how-become-member/online-membership",
+   "href": "/moje-knihovna/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/how-become-member/physical-membership",
+   "href": "/cz/services/how-become-member/physical-membership",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 65,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/how-become-member/physical-membership",
+   "href": "/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 66,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/how-become-member/physical-membership",
+   "href": "/moje-knihovna/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 98,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/how-become-member/physical-membership",
+   "href": "/en/1553-online-membership/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/library-card",
+   "href": "/cz/services/library-card",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "/cz/services/library-card/physical-card",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 68,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "/en/muj-ucet/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/c7/24808_c75184387f83f9f9312dcd589d3f3f36.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/96/24809_965c2ed103c099400eb27cb6bd0cced8.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/a3/24810_a36eb2f45d552fc6a9f57007ac70d6af.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/46/24811_46d2e2b9a1f082ce82ded5199701ab55.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/6b/24808_6bb3bce94a37cd742f4bfebcbca34abe.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/06/24809_0653459bdaf1a1be1a35a5371bb26f05.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/56/24810_56f48a2232866c1a81398f8a944b5441.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 153,
+   "cat": "image",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "href": "https://www.mlp.cz/noRW_photodisplay/30/24811_300acec22bcbfaf4262a049aaf5aaadd.jpg",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/library-card/virtual-library-card",
+   "href": "/cz/services/library-card/virtual-library-card",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 65,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/library-card/virtual-library-card",
+   "href": "/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 68,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/library-card/virtual-library-card",
+   "href": "/en/muj-ucet/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/library-members",
+   "href": "/cz/services/library-members",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/personal-data-protection",
+   "href": "/cz/services/personal-data-protection",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 65,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/personal-data-protection",
+   "href": "/en/branches/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/pricelist",
+   "href": "/cz/services/pricelist",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 67,
+   "cat": "old_url",
+   "page": "https://www.mlp.cz/en/services/pricelist",
+   "href": "https://www.mlp.cz/en/about-us/library-rules/",
+   "page_status": 200,
+   "target_status": 404,
+   "state": "still_broken"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/public-internet",
+   "href": "/cz/services/public-internet",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  },
+  {
+   "row": 11,
+   "cat": "lang_switch",
+   "page": "https://www.mlp.cz/en/services/remote-access-database",
+   "href": "/cz/services/remote-access-database",
+   "page_status": 200,
+   "state": "fixed_link_changed"
+  }
+ ]
+}

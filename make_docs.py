@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render report/report.json as PREHLED.md (readable on GitHub) and report/opravy.xlsx."""
 import json
+import os
 import sys
 from collections import Counter, OrderedDict
 
@@ -53,14 +54,47 @@ for r in rows:
     order.setdefault(r["cat"], []).append(r)
 cat_order = sorted(order, key=lambda c: (order[c][0]["priority"], -len(order[c])))
 
+def cz_date(iso):
+    y, m, dd = iso.split("-")
+    return f"{int(dd)}. {int(m)}. {y}"
+
+
+zmeny = None
+if os.path.exists(f"{REP}/zmeny.json"):
+    zmeny = json.load(open(f"{REP}/zmeny.json"))
+
 L = []
 L.append("# Nefunkční odkazy na www.mlp.cz\n")
-L.append(f"Kontrola proběhla 22. 11. 2026. Prošli jsme **{s['pages']:,} stránek** ze sitemapy a ověřili "
-         f"**{s['internal_checked'] + s['external_checked']:,} adres** (odkazy i obrázky). "
-         f"Nalezeno **{s['total']} chybných odkazů na {s['pages_affected']} stránkách**.\n".replace(",", " "))
+if s.get("partial"):
+    L.append(f"**Stav k {cz_date(s['date'])}.** První úplná kontrola proběhla 22. 11. 2026 (prošli jsme {s['pages']:,} stránek ze sitemapy "
+             f"a ověřili {s['internal_checked'] + s['external_checked']:,} adres). {cz_date(s['date'])} jsme znovu ověřili všechny tehdy nalezené chyby. "
+             f"**Zbývá opravit {s['total']} chybných odkazů na {s['pages_affected']} stránkách.**\n".replace(",", " "))
+else:
+    L.append(f"**Stav k {cz_date(s['date'])}.** Prošli jsme **{s['pages']:,} stránek** ze sitemapy a ověřili "
+             f"**{s['internal_checked'] + s['external_checked']:,} adres** (odkazy i obrázky). "
+             f"Nalezeno **{s['total']} chybných odkazů na {s['pages_affected']} stránkách**.\n".replace(",", " "))
 L.append("- Celý seznam jako tabulka pro Excel: [`report/opravy.xlsx`](report/opravy.xlsx) "
          "(jeden řádek = jedna stránka a jeden chybný odkaz, s filtry podle typu a priority).")
 L.append("- Jak kontrola proběhla: viz [konec stránky](#jak-kontrola-proběhla).\n")
+
+if zmeny:
+    L.append(f"## Změny od minulé kontroly ({cz_date(zmeny['prev_date'])} → {cz_date(zmeny['date'])})\n")
+    L.append(f"- **Opraveno: {len(zmeny['fixed'])} výskytů** chybných odkazů")
+    if zmeny["new_searched"]:
+        L.append(f"- **Nově přibylo: {len(zmeny['new'])} výskytů**")
+    else:
+        L.append("- Nové chyby se při této kontrole nehledaly (ověřovaly se jen dříve nalezené).")
+    L.append(f"- Zbývá: {zmeny['occurrences']} výskytů (minule {zmeny['prev_occurrences']})\n")
+    if zmeny["fixed"]:
+        by = Counter(f["cat_label"] for f in zmeny["fixed"])
+        L.append("Opraveno podle typu: " + ", ".join(f"{k} ({v})" for k, v in by.most_common()) + ".\n")
+    if zmeny["new"]:
+        L.append("<details><summary>Nově nalezené chyby</summary>\n")
+        L.append("| Typ | Stránka | Chybný odkaz |")
+        L.append("|---|---|---|")
+        for f in zmeny["new"][:100]:
+            L.append(f"| {md(f['cat_label'])} | [{md(f['title'] or short(f['page']), 60)}]({f['page']}) | `{md(f['href'], 100)}` |")
+        L.append("\n</details>\n")
 
 L.append("## Souhrn\n")
 L.append("| Typ chyby | Priorita | Počet |")
@@ -147,4 +181,10 @@ ws2.column_dimensions["A"].width = 40
 for col in "BCD":
     ws2.column_dimensions[col].width = 20
 wb.save(f"{REP}/opravy.xlsx")
+
+import csv  # noqa: E402
+with open(f"{REP}/opravy.csv", "w", newline="", encoding="utf-8-sig") as fh:
+    w = csv.writer(fh, delimiter=";")
+    for row in ws.iter_rows(values_only=True):
+        w.writerow(["" if v is None else v for v in row])
 print("rows:", ws.max_row - 1, "cats:", Counter(r["cat"] for r in rows).most_common(3))

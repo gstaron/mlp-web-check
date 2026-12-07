@@ -1,25 +1,33 @@
 # Nefunkční odkazy na www.mlp.cz
 
-Kontrola proběhla 22. 11. 2026. Prošli jsme **1 393 stránek** ze sitemapy a ověřili **10 624 adres** (odkazy i obrázky). Nalezeno **215 chybných odkazů na 320 stránkách**.
+**Stav k 7. 12. 2026.** První úplná kontrola proběhla 22. 11. 2026 (prošli jsme 1 393 stránek ze sitemapy a ověřili 10 624 adres). 7. 12. 2026 jsme znovu ověřili všechny tehdy nalezené chyby. **Zbývá opravit 209 chybných odkazů na 155 stránkách.**
 
 - Celý seznam jako tabulka pro Excel: [`report/opravy.xlsx`](report/opravy.xlsx) (jeden řádek = jedna stránka a jeden chybný odkaz, s filtry podle typu a priority).
 - Jak kontrola proběhla: viz [konec stránky](#jak-kontrola-proběhla).
+
+## Změny od minulé kontroly (22. 11. 2026 → 7. 12. 2026)
+
+- **Opraveno: 232 výskytů** chybných odkazů
+- Nové chyby se při této kontrole nehledaly (ověřovaly se jen dříve nalezené).
+- Zbývá: 364 výskytů (minule 596)
+
+Opraveno podle typu: Přepínač jazyka EN vede na 404 (192), Chybně zapsaný odkaz (33), Cizí web nedostupný / zaniklý (4), Odkaz na starý / testovací web knihovny (3).
 
 ## Souhrn
 
 | Typ chyby | Priorita | Počet |
 |---|---|---:|
-| [Chybně zapsaný odkaz](#malformed) | 1 | 41 |
+| [Chybně zapsaný odkaz](#malformed) | 1 | 40 |
 | [Stará / neexistující adresa na mlp.cz](#old-url) | 1 | 34 |
-| [Odkaz na starý / testovací web knihovny](#old-domain) | 1 | 12 |
 | [Chybějící dokument / soubor](#document) | 1 | 11 |
+| [Odkaz na starý / testovací web knihovny](#old-domain) | 1 | 11 |
 | [Odkaz na nepublikovaný článek](#unpublished) | 1 | 9 |
 | [Přepínač jazyka EN vede na 404](#lang-switch) | 1 | 1 |
 | [Cizí web: stránka neexistuje (404)](#external-404) | 2 | 25 |
 | [Nefunkční obrázek ze starého webu](#image) | 2 | 19 |
 | [Neexistující záznam v katalogu](#catalog) | 2 | 1 |
 | [Smazaná akce](#event) | 2 | 1 |
-| [Cizí web nedostupný / zaniklý](#external-dead) | 3 | 42 |
+| [Cizí web nedostupný / zaniklý](#external-dead) | 3 | 38 |
 | [Cizí web bez https – ověřit ručně](#external-http) | 3 | 17 |
 | [Odkaz na prázdný výpis akcí](#listing-empty) | 3 | 2 |
 
@@ -27,16 +35,16 @@ Priorita 1 = odkaz vede na chybovou stránku nebo jde o chybu celého webu. Prio
 
 <a id="malformed"></a>
 
-## Chybně zapsaný odkaz (41)
+## Chybně zapsaný odkaz (40)
 
 Priorita 1. Adresa je zapsaná chybně (přilepený text, chybějící doména, adresa interního serveru „//OREL/“, mezery). Stačí odkaz opravit v editoru – návrh správné adresy je v tabulce.
 
 | Kde | Text odkazu | Chybný odkaz | Navržená oprava |
 |---|---|---|---|
-| [Tvůrčí psaní s Viktorem Špačkem II: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Ivanem A. Buninem: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9839)<br>a dalších 26 | Viktorem Špačkem | `//OREL/katalog/osoba/spacek-viktor/1448672` | `https://www.mlp.cz/katalog/osoba/spacek-viktor/1448672` ✓ ověřeno |
-| [Tvůrčí psaní s Viktorem Špačkem II: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>a dalších 19 | Ernesta Hemingwaye | `//OREL/katalog/osoba/hemingway-ernest/1169466` | `https://www.mlp.cz/katalog/osoba/hemingway-ernest/1169466` ✓ ověřeno |
-| [Tvůrčí psaní s Viktorem Špačkem II: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>a dalších 19 | Raymonda Carvera | `//OREL/katalog/osoba/carver-raymond/1212424` | `https://www.mlp.cz/katalog/osoba/carver-raymond/1212424` ✓ ověřeno |
-| [Tvůrčí psaní s Viktorem Špačkem II: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>a dalších 19 | Antona Pavloviče Čechova | `//OREL/katalog/osoba/cechov-anton-pavlovic/1177217` | `https://www.mlp.cz/katalog/osoba/cechov-anton-pavlovic/1177217` ✓ ověřeno |
+| [Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Ivanem A. Buninem: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9839)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>a dalších 18 | Viktorem Špačkem | `//OREL/katalog/osoba/spacek-viktor/1448672` | `https://www.mlp.cz/katalog/osoba/spacek-viktor/1448672` ✓ ověřeno |
+| [Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821)<br>a dalších 11 | Ernesta Hemingwaye | `//OREL/katalog/osoba/hemingway-ernest/1169466` | `https://www.mlp.cz/katalog/osoba/hemingway-ernest/1169466` ✓ ověřeno |
+| [Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821)<br>a dalších 11 | Raymonda Carvera | `//OREL/katalog/osoba/carver-raymond/1212424` | `https://www.mlp.cz/katalog/osoba/carver-raymond/1212424` ✓ ověřeno |
+| [Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9819)<br>[Tvůrčí psaní s Viktorem Špačkem I: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-i-obsazeno/703)<br>[Tvůrčí psaní s Viktorem Špačkem: Petřiny: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-petriny-obsazeno/9821)<br>a dalších 11 | Antona Pavloviče Čechova | `//OREL/katalog/osoba/cechov-anton-pavlovic/1177217` | `https://www.mlp.cz/katalog/osoba/cechov-anton-pavlovic/1177217` ✓ ověřeno |
 | [Tvůrčí psaní s Ivanem A. Buninem: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9839)<br>[Tvůrčí psaní s Ivanem A. Buninem: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9841)<br>[Tvůrčí psaní s Ivanem A. Buninem: obsazeno](https://www.mlp.cz/cz/akce/tvurci-psani-s-ivanem-buninem-obsazeno/9843)<br>a dalších 4 | Ivana Alexejeviče Bunina | `//OREL/katalog/osoba/bunin-ivan-aleksejevic/1176558` | `https://www.mlp.cz/katalog/osoba/bunin-ivan-aleksejevic/1176558` ✓ ověřeno |
 | [Jak používat knihovnu bez obsluhy?](https://www.mlp.cz/cz/novinky/jak-pouzivat-knihovnu-bez-obsluhy)<br>[Návod na knihovnu bez obsluhy](https://www.mlp.cz/cz/novinky/navod-na-knihovnu-bez-obsluhy)<br>[Knihovna bez obsluhy](https://www.mlp.cz/cz/napoveda/knihovna-bez-obsluhy) | Mého účtu | `https://napoveda/muj-ucet/` | `https://www.mlp.cz/napoveda/muj-ucet/` ✓ ověřeno |
 | [Divadlo Říše loutek znovu otevřelo](https://www.mlp.cz/cz/novinky/divadlo-rise-loutek-znovu-otevrelo)<br>[Den dyslexie 2026](https://www.mlp.cz/cz/novinky/den-dyslexie-2026) | Ústřední knihovny / Ústřední knihovna | `//OREL/pobocky/ustredni-knihovna/` | `https://www.mlp.cz/pobocky/ustredni-knihovna/` ✓ ověřeno |
@@ -70,7 +78,6 @@ Priorita 1. Adresa je zapsaná chybně (přilepený text, chybějící doména, 
 | [Výměna pokojovek](https://www.mlp.cz/cz/novinky/vymena-pokojovek) | Barrandov. | `https://pobocky/barrandov/` | `https://www.mlp.cz/pobocky/barrandov/` ✓ ověřeno |
 | [Povinné výtisky](https://www.mlp.cz/cz/o-knihovne/povinne-vytisky) | nakup@mlp.cz | `//OREL/User/rehakj/01_DRAMATURGIE%20WEB%20VÁLKA/2026/09_ZÁŘÍ/Povinný%20výtisk/nakup@mlp.cz` | `mailto:nakup@mlp.cz` |
 | [Nabídka z fondu](https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/nabidka-z-fondu) | České filmy | `https://katalog/davka/NFW-HAN-SLU-P-FIL-CES-DOS#/c_s_ol=espQCId-eq:NFW-HAN-SLU-P-FIL-CES-DOS-amp:navigation-e…` | `https://www.mlp.cz/katalog/davka/NFW-HAN-SLU-P-FIL-CES-DOS#/c_s_ol=espQCId-eq:NFW-HAN-SLU-P-FIL-CES-DOS-amp:n…` ✓ ověřeno |
-| [Petřiny](https://www.mlp.cz/cz/pobocky/petriny) | Artotéky | `/o-knihovne/sluzby/specializovana-oddeleni/artoteka/,které` | `https://www.mlp.cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/` ✓ ověřeno |
 | [Mobile library](https://www.mlp.cz/en/pobocky/mobile-library) | + | `tel:+` | Odkaz „tel:+“ neobsahuje číslo. Doplňte telefonní číslo nebo odkaz odstraňte. |
 | [Mobile library](https://www.mlp.cz/en/pobocky/mobile-library) |  | `mailto:` | Odkaz „mailto:“ neobsahuje e-mailovou adresu. Doplňte ji nebo odkaz odstraňte. |
 | [Mobile library](https://www.mlp.cz/en/pobocky/mobile-library) | Knihy v pohybu | `/cz/projekty/akce/knihy-v-pohybu/.(only` | `https://www.mlp.cz/cz/projekty/akce/knihy-v-pohybu/` |
@@ -118,27 +125,6 @@ Priorita 1. Adresa na novém webu neexistuje (většinou adresa ze starého webu
 | [Mobile library](https://www.mlp.cz/en/pobocky/mobile-library) | bibliobuses | `http://www.mlp.cz/en/branches-and-contacts/book-bus/` |  |
 | [Physical membership](https://www.mlp.cz/en/services/how-become-member/physical-membership) | HERE | `/en/1553-online-membership/` |  |
 
-<a id="old-domain"></a>
-
-## Odkaz na starý / testovací web knihovny (12)
-
-Priorita 1. Odkazy na starý / testovací web knihovny (old.mlp.cz, demo.mlp.cz, wwwbeta.mlp.cz, l.mlp.cz), který už nefunguje. Nahraďte odkazem na stránku na www.mlp.cz, nebo odkaz odstraňte.
-
-| Kde | Text odkazu | Chybný odkaz |
-|---|---|---|
-| [PressReader nově dostupný i z domova](https://www.mlp.cz/cz/novinky/pressreader-nove-dostupny-i-z-domova)<br>[Věda, noviny, časopisy](https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy)<br>[Databáze na pobočkách](https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach) | Vstup do databáze PressReader / Vstup do databáze | `http://l.mlp.cz/pressreader` |
-| [Projekt Bookstart na našich pobočkách](https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach) | Lužiny | `https://old.mlp.cz/pobocky/luziny/` |
-| [Projekt Bookstart na našich pobočkách](https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach) | Stodůlky | `https://old.mlp.cz/pobocky/stodulky/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Barrandov | `https://demo.mlp.cz/pobocky/barrandov/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Lužiny | `https://demo.mlp.cz/pobocky/luziny/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Ústřední knihovna | `https://demo.mlp.cz/pobocky/ustredni-knihovna/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Velký mlýn | `https://demo.mlp.cz/pobocky/velky-mlyn/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek CČM | `https://demo.mlp.cz/pobocky/kiosek-ccm/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek DBK | `https://demo.mlp.cz/pobocky/kiosek-dbk/` |
-| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek Chodov | `https://demo.mlp.cz/pobocky/kiosek-chodov/` |
-| [Praha město literatury](https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury) | Městská knihovna v Praze | `http://wwwbeta.mlp.cz/cz/` |
-| [Nabídka z fondu](https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu) | Naučnou literaturu o problematice pohybového znevýhodnění | `https://demo.mlp.cz/katalog/davka/NFW_POHYB_HANDICAP?p=#/c_s_ol=espQCId-eq:NFW_POHYB_HANDICAP` |
-
 <a id="document"></a>
 
 ## Chybějící dokument / soubor (11)
@@ -158,6 +144,26 @@ Priorita 1. Odkazovaný dokument (PDF) neexistuje – hlavně staré odkazy `/cz
 | [Jezerka](https://www.mlp.cz/en/pobocky/jezerka) | Nabídka online programů pro školy | `/cz/dokumenty/?act=get&check=ea7a085858d1d2daf5dd56a64d82d2a4&id=2504&noinc=1` |
 | [Jezerka](https://www.mlp.cz/en/pobocky/jezerka) | Nabídka besed pro školy | `/cz/dokumenty/?act=get&check=45f0cb73bbcee6df92a51135dbc4a8db&id=2765&noinc=1` |
 | [Mobile library](https://www.mlp.cz/en/pobocky/mobile-library) | TIMETABLE in PDF czech version | `/cz/dokumenty/?act=get&check=6037e7b126d2b6645c4b9e154155003f&id=707&noinc=1` |
+
+<a id="old-domain"></a>
+
+## Odkaz na starý / testovací web knihovny (11)
+
+Priorita 1. Odkazy na starý / testovací web knihovny (old.mlp.cz, demo.mlp.cz, wwwbeta.mlp.cz, l.mlp.cz), který už nefunguje. Nahraďte odkazem na stránku na www.mlp.cz, nebo odkaz odstraňte.
+
+| Kde | Text odkazu | Chybný odkaz |
+|---|---|---|
+| [Projekt Bookstart na našich pobočkách](https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach) | Lužiny | `https://old.mlp.cz/pobocky/luziny/` |
+| [Projekt Bookstart na našich pobočkách](https://www.mlp.cz/cz/novinky/projekt-bookstart-na-nasich-pobockach) | Stodůlky | `https://old.mlp.cz/pobocky/stodulky/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Barrandov | `https://demo.mlp.cz/pobocky/barrandov/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Lužiny | `https://demo.mlp.cz/pobocky/luziny/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Ústřední knihovna | `https://demo.mlp.cz/pobocky/ustredni-knihovna/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Velký mlýn | `https://demo.mlp.cz/pobocky/velky-mlyn/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek CČM | `https://demo.mlp.cz/pobocky/kiosek-ccm/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek DBK | `https://demo.mlp.cz/pobocky/kiosek-dbk/` |
+| [Rychlá platba kartou v samoobslužné pokladně](https://www.mlp.cz/cz/novinky/rychla-platba-kartou-v-samoobsluzne-pokladne) | Kiosek Chodov | `https://demo.mlp.cz/pobocky/kiosek-chodov/` |
+| [Praha město literatury](https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury) | Městská knihovna v Praze | `http://wwwbeta.mlp.cz/cz/` |
+| [Nabídka z fondu](https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu) | Naučnou literaturu o problematice pohybového znevýhodnění | `https://demo.mlp.cz/katalog/davka/NFW_POHYB_HANDICAP?p=#/c_s_ol=espQCId-eq:NFW_POHYB_HANDICAP` |
 
 <a id="unpublished"></a>
 
@@ -183,7 +189,7 @@ Priorita 1. Odkaz vede na nepublikovaný článek, návštěvník uvidí „Př�
 
 Priorita 1. Na českých stránkách bez anglického překladu vede přepínač „EN“ v hlavičce na `/en/…` se stejnou cestou, což končí chybou 404. **Oprava pro správce webu:** u stránek bez překladu přepínač skrýt, nebo ho nasměrovat na https://www.mlp.cz/en.
 
-Týká se 198 stránek, např. [/cz/o-knihovne](https://www.mlp.cz/cz/o-knihovne), [/cz/kariera](https://www.mlp.cz/cz/kariera), [/cz/napoveda](https://www.mlp.cz/cz/napoveda), [/cz/o-knihovne/sluzby](https://www.mlp.cz/cz/o-knihovne/sluzby), [/cz/o-knihovne/sluzby-pro-obcany-ukrajiny](https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny). Úplný seznam je v tabulce `opravy.xlsx`.
+Týká se 6 stránek, např. [/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/novinky](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/novinky), [/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/novinky](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/novinky), [/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/novinky](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/novinky), [/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/novinky](https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/novinky), [/cz/o-knihovne/sluzby-pro-obcany-ukrajiny/novinky](https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny/novinky). Úplný seznam je v tabulce `opravy.xlsx`.
 
 <a id="external-404"></a>
 
@@ -269,7 +275,7 @@ Priorita 2. Akce byla smazána. Odkaz odstraňte nebo nahraďte.
 
 <a id="external-dead"></a>
 
-## Cizí web nedostupný / zaniklý (42)
+## Cizí web nedostupný / zaniklý (38)
 
 Priorita 3. Cizí web se opakovaně (třikrát) nepodařilo načíst – pravděpodobně zanikl. Ověřte v prohlížeči a případně odkaz odstraňte.
 
@@ -287,8 +293,6 @@ Priorita 3. Cizí web se opakovaně (třikrát) nepodařilo načíst – pravdě
 | [Ediční plán E-knihovny: podzim/zima 2026](https://www.mlp.cz/cz/novinky/edicni-plan-e-knihovny-podzimzima-2026) | E-knihovny.cz | `http://e-knihovny.cz` |
 | [Knihovna na vlnách: multižánrový festival probíhá do 16. 7.…](https://www.mlp.cz/cz/novinky/knihovna-na-vlnach-multizanrovy-festival-probiha-do-16-7-2026) | https://martinastara.cz/ | `https://martinastara.cz/` |
 | [Rozhovor: Věra Ryšavá a Daniela Jelínková](https://www.mlp.cz/cz/novinky/rozhovor-vera-rysava-daniela-jelinkova) | Reportáž o výročí na PRAHA TV | `https://prahatv.eu/zpravy/praha/praha-11/17961/mestska-knihovna-opatov-oslavila-40-narozeniny` |
-| [Teatrologická společnost slaví úspěchy](https://www.mlp.cz/cz/novinky/teatrologicka-spolecnost-slavi-uspechy) | http://rvs.paleontologie.cz/ | `http://rvs.paleontologie.cz/` |
-| [Zažít město jinak 2026: sousedské slavnosti na našich poboč…](https://www.mlp.cz/cz/novinky/zazit-mesto-jinak-2026-sousedske-slavnosti-na-nasich-pobockach) | https://zazitmestojinak.cz/ | `https://zazitmestojinak.cz/` |
 | [Partneři](https://www.mlp.cz/cz/o-knihovne/partneri) | www.ppas.cz | `http://www.ppas.cz/` |
 | [Projekt CENTRAL](https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central) | Souborného katalogu ČR ostatním knihovnám | `https://aleph.nkp.cz/F/?func=file&file_name=base-list` |
 | [Projekt CENTRAL](https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central) | informace zde | `http://aleph.nkp.cz/web/z3950_cze.htm` |
@@ -312,9 +316,7 @@ Priorita 3. Cizí web se opakovaně (třikrát) nepodařilo načíst – pravdě
 | [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu) | www.imdb.cz | `http://www.imdb.cz` |
 | [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu) | http://web.nfa.cz/…h/index.html | `http://web.nfa.cz/CeskyHranyFilm/cz/obsah/index.html` |
 | [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu) | http://mus.jib.cz/ | `http://mus.jib.cz/` |
-| [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu) | www.rozhlas.cz/d-dur/portal/ | `http://www.rozhlas.cz/d-dur/portal/` |
 | [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu) | http://koncertyvpraze.cz/ | `http://koncertyvpraze.cz/` |
-| [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu) | http://www.cenyandel.cz/ | `http://www.cenyandel.cz/` |
 | [Doporučujeme na internetu](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu) | http://hudebnirozhledy.scena.cz/www/index.php | `http://hudebnirozhledy.scena.cz/www/index.php` |
 | [Hudební e-zdroje](https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/hudebni-e-zdroje) | Vstup do databáze | `https://shibboleth2sp.sams.oup.com/Shibboleth.sso/Login?entityID=https://gryf.mlp.cz/idp/shibboleth&target=ht…` |
 

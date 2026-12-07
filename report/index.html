@@ -299,6 +299,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   fetch("report.json").then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     var s = d.summary;
+    if (s.date) { var p = s.date.split("-"); el("date").textContent = "stav k " + (+p[2]) + ". " + (+p[1]) + ". " + p[0]; }
     el("s-pages").textContent = fmt(s.pages); el("m-pages").textContent = fmt(s.pages);
     el("s-links").textContent = fmt(s.internal_checked + s.external_checked);
     el("s-total").textContent = fmt(s.total);
