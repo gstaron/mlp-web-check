@@ -1,0 +1,3 @@
+mlp.cz 2026-12-07: zostáva 209 chybných odkazov na 155 stránkach (priorita 1: 106, 2: 46, 3: 57).
+Od 2026-11-22: opravené 232 výskytov, nové 0, spolu výskytov 364 (predtým 596).
+Opravené: Přepínač jazyka EN vede na 404 (192), Chybně zapsaný odkaz (33), Cizí web nedostupný / zaniklý (4).

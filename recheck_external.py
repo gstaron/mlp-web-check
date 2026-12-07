@@ -34,4 +34,10 @@ with open(f"{D}/external2.jsonl", "w") as f:
             time.sleep(3)
         f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
         time.sleep(1)
+# URLs that are still ambiguous go to a third pass with curl (curl_verify.sh)
+with open(f"{D}/ambiguous.txt", "w") as f:
+    for l in open(f"{D}/external2.jsonl"):
+        r = json.loads(l)
+        if r["status"] in (None, 401, 403, 418, 429, 500, 525):
+            f.write(r["url"] + "\n")
 print("DONE", len(todo))

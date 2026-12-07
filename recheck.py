@@ -76,6 +76,13 @@ def target_ok(url):
     return ok, st
 
 
+def listing_empty(url):
+    from bs4 import BeautifulSoup
+    r = polite_get(url)
+    view = BeautifulSoup(r.text, "html.parser").select_one("main .views-element-container")
+    return r.status_code == 200 and view is not None and not view.select(".views-row, article, li")
+
+
 results = []
 for n, (page, items) in enumerate(sorted(todo.items())):
     try:
@@ -85,18 +92,17 @@ for n, (page, items) in enumerate(sorted(todo.items())):
     except requests.RequestException as e:
         pst, links = None, []
     present = {l["raw"] for l in links}
-    present_stripped = {(l["raw"] or "").strip() for l in links}
+    present_norm = {normalize(page, l["raw"]) for l in links if l["raw"] is not None}
     for i, raw in items:
         row = rows[i]
         rec = {"row": i, "cat": row["cat"], "page": page, "href": raw, "page_status": pst}
         if pst != 200:
             rec["state"] = "page_gone"
-        elif raw not in present:
-            # whitespace-only fixes: the raw href changed but the stripped one is there
+        elif raw not in present and not (row["cat"] == "listing_empty" and normalize(page, raw) in present_norm):
             rec["state"] = "fixed_link_changed"
         else:
             if row["cat"] == "listing_empty":
-                rec["state"] = "still_present"  # judged separately below
+                rec["state"] = "still_broken" if listing_empty(normalize(page, raw)) else "fixed_target_works"
             elif row["cat"] == "malformed":
                 rec["state"] = "still_broken"
             else:

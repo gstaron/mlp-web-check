@@ -1815,7 +1815,7 @@
    "page": "https://www.mlp.cz/cz/novinky/knihovna-na-veletrzich-i-jako-hostitel-festivalu",
    "href": "https://www.mlp.cz/akce/vsechny-akce?field_event_type_target_id=11&nid_entityreference_filter=571&field_event_instance_time_range_value=2026-03-12&field_event_instance_time_range_value_1=2026-03-19&field_event_audience_value=0",
    "page_status": 200,
-   "state": "fixed_link_changed"
+   "state": "still_broken"
   },
   {
    "row": 37,
@@ -3789,7 +3789,7 @@
    "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka",
    "href": "https://www.mlp.cz/cz/akce?field_event_type_target_id=21&nid_entityreference_filter=549&field_event_instance_time_range_value=",
    "page_status": 200,
-   "state": "fixed_link_changed"
+   "state": "still_broken"
   },
   {
    "row": 11,

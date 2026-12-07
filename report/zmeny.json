@@ -1,0 +1,1866 @@
+{
+ "prev_date": "2026-11-22",
+ "date": "2026-12-07",
+ "prev_occurrences": 596,
+ "occurrences": 364,
+ "fixed": [
+  {
+   "cat": "external_dead",
+   "cat_label": "Cizí web nedostupný / zaniklý",
+   "href": "http://rvs.paleontologie.cz/",
+   "page": "https://www.mlp.cz/cz/novinky/teatrologicka-spolecnost-slavi-uspechy",
+   "title": "Teatrologická společnost slaví úspěchy",
+   "priority": 3
+  },
+  {
+   "cat": "external_dead",
+   "cat_label": "Cizí web nedostupný / zaniklý",
+   "href": "http://www.cenyandel.cz/",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "title": "Doporučujeme na internetu",
+   "priority": 3
+  },
+  {
+   "cat": "external_dead",
+   "cat_label": "Cizí web nedostupný / zaniklý",
+   "href": "http://www.rozhlas.cz/d-dur/portal/",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "title": "Doporučujeme na internetu",
+   "priority": 3
+  },
+  {
+   "cat": "external_dead",
+   "cat_label": "Cizí web nedostupný / zaniklý",
+   "href": "https://zazitmestojinak.cz/",
+   "page": "https://www.mlp.cz/cz/novinky/zazit-mesto-jinak-2026-sousedske-slavnosti-na-nasich-pobockach",
+   "title": "Zažít město jinak 2026: sousedské slavnosti na našich pobočkách",
+   "priority": 3
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/eknihy",
+   "title": "E-knihovna",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/kariera",
+   "title": "Kariéra",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici",
+   "title": "Dobrovolníci",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/kariera/dobrovolnici/pribehy-dobrovolniku/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/kariera/informace-pro-uchazece",
+   "title": "Informace pro uchazeče",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/kariera/stante-se-praktikantem",
+   "title": "Staňte se praktikantem",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda",
+   "title": "Nápověda",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni",
+   "title": "Bezhotovostní placení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/online-platba-pri-nakupu-vstupenek",
+   "title": "Online platba při nákupu vstupenek",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/penezni-zaloha",
+   "title": "Peněžní záloha",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/qr-kod-pro-platby",
+   "title": "QR kód pro platby",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/bezhotovostni-placeni/samoobsluzna-pokladna",
+   "title": "Samoobslužná pokladna",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz",
+   "title": "Čtenářský průkaz",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/fyzicky-prukaz",
+   "title": "Fyzický průkaz",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/prukaz-v-mobilni-penezence",
+   "title": "Průkaz v mobilní peněžence",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/ctenarsky-prukaz/virtualni-prukaz",
+   "title": "Virtuální průkaz",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem",
+   "title": "Jak se stát čtenářem",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/bank-id",
+   "title": "Bank iD",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/e-zapis",
+   "title": "E-zápis",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/edoklady-v-knihovne",
+   "title": "eDoklady v knihovně",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-se-stat-ctenarem/zapis-v-knihovne",
+   "title": "Zápis v knihovně",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-si-objednat-knihu-k-nahlednuti",
+   "title": "Jak si objednat knihu k nahlédnutí",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/jak-zrusit-ctenarsky-ucet",
+   "title": "Jak zrušit čtenářský účet",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/knihovna-bez-obsluhy",
+   "title": "Knihovna bez obsluhy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/muj-ucet",
+   "title": "Můj účet",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/nastaveni-prezdivky",
+   "title": "Nastavení přezdívky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/online-clenstvi",
+   "title": "Online členství",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/poskozeni-nebo-ztrata-knihy",
+   "title": "Poškození nebo ztráta knihy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/povoleni-cookies",
+   "title": "Povolení cookies",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/prodlouzeni-prukazu-online",
+   "title": "Prodloužení průkazu online",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/prodlouzeni-vypujcky",
+   "title": "Prodloužení výpůjčky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace",
+   "title": "Rezervace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-spravovat-rezervaci",
+   "title": "Jak spravovat rezervaci",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-vytvorit-rezervaci",
+   "title": "Jak vytvořit rezervaci",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/rezervace/jak-vyzvednout-splnenou-rezervaci",
+   "title": "Jak vyzvednout splněnou rezervaci",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/samoobsluzne-pujcovani",
+   "title": "Samoobslužné půjčování",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/samoobsluzne-vraceni",
+   "title": "Samoobslužné vracení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/vstup-do-knihovny-bez-obsluhy",
+   "title": "Vstup do knihovny bez obsluhy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/napoveda/zmena-hesla",
+   "title": "Změna hesla",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne",
+   "title": "O knihovně",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/knihovni-rad",
+   "title": "Knihovní řád",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/kontakty",
+   "title": "Kontakty",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/kontakty/dulezite-kontakty",
+   "title": "Důležité kontakty",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/partneri",
+   "title": "Partneři",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty",
+   "title": "Povinné informace a dokumenty",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav",
+   "title": "Archiv tiskových zpráv",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2020",
+   "title": "Rok 2020",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2021",
+   "title": "Rok 2021",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2022",
+   "title": "Rok 2022",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2023",
+   "title": "Rok 2023",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2024",
+   "title": "Rok 2024",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2025",
+   "title": "Rok 2025",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/archiv-tiskovych-zprav/rok-2026",
+   "title": "Rok 2026",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/athene-vyrocni-zpravy",
+   "title": "Athene a výroční zprávy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/dokumenty-pro-ctenare",
+   "title": "Dokumenty pro čtenáře",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/nabidka-nepotrebneho-moviteho-majetku",
+   "title": "Nabídka nepotřebného movitého majetku",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/ochrana-osobnich-udaju",
+   "title": "Ochrana osobních údajů",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/oznameni-protipravniho-jednani",
+   "title": "Oznámení protiprávního jednání",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/poskytovani-informaci",
+   "title": "Poskytování informací",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace",
+   "title": "Povinně dostupné informace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/cookies",
+   "title": "Cookies",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/ostatni",
+   "title": "Ostatní",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/povinne-dostupne-informace/prohlaseni-o-pristupnosti",
+   "title": "Prohlášení o přístupnosti",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/verejne-zakazky",
+   "title": "Veřejné zakázky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-informace-dokumenty/zrizovaci-listina",
+   "title": "Zřizovací listina",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/povinne-vytisky",
+   "title": "Povinné výtisky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/praha-mesto-literatury",
+   "title": "Praha město literatury",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/pro-media",
+   "title": "Pro média",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/pronajem-salu",
+   "title": "Pronájem sálů",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/prvni-verejna-knihovna-v-praze",
+   "title": "První veřejná knihovna v Praze",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby",
+   "title": "Služby pro čtenáře a návštěvníky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online",
+   "title": "Služby online",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/kultura-online/online-akce",
+   "title": "Online akce",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/kultura-online/soundcloud",
+   "title": "Soundcloud",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/mobilni-aplikace",
+   "title": "Mobilní aplikace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-online/oborove-databaze",
+   "title": "Oborové databáze",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny",
+   "title": "Služby pro knihovny",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/knihovnycz",
+   "title": "Knihovny.cz",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/kultura-vzdelava-spojuje",
+   "title": "Kultura vzdělává a spojuje",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/mistni-knihovny-v-praze",
+   "title": "Místní knihovny v Praze",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/projekt-central",
+   "title": "Projekt CENTRAL",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-knihovny/roi-vyplati-se-knihovna",
+   "title": "ROI - Vyplatí se knihovna?",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny",
+   "title": "Služby pro občany Ukrajiny",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-obcany-ukrajiny/poslugi-dlya-gromadyan-ukraini",
+   "title": "Послуги для громадян України",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly",
+   "title": "Služby pro školy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/bibliobus-oskar",
+   "title": "Bibliobus Oskar",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/lekce-pro-skoly",
+   "title": "Lekce pro školy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/noc-s-andersenem",
+   "title": "Noc s Andersenem",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby-pro-skoly/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/cenik-sluzeb",
+   "title": "Ceník služeb",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/digitalizace-na-zakazku",
+   "title": "Digitalizace na zakázku",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje",
+   "title": "E-knihy / E-zdroje",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach",
+   "title": "Databáze na pobočkách",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/digitalni-knihovna-kramerius",
+   "title": "Digitální knihovna Kramerius",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/digitalni-knihovny",
+   "title": "Digitální knihovny",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/e-knihy",
+   "title": "E-knihy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/hudba",
+   "title": "Hudba",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy",
+   "title": "Věda, noviny, časopisy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/webove-knihy",
+   "title": "Webové knihy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/filmy",
+   "title": "Filmy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/hudba",
+   "title": "Hudba",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/internet-v-knihovne",
+   "title": "Internet v knihovně",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/kiosky",
+   "title": "Kiosky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier",
+   "title": "Knihovna bez bariér",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni",
+   "title": "Mentálně znevýhodnění",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/desatero-komunikace",
+   "title": "Desatero komunikace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/nabidka-z-fondu",
+   "title": "Nabídka z fondu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/mentalne-znevyhodneni/organizace-spolky",
+   "title": "Organizace a spolky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni",
+   "title": "Pohybově znevýhodnění",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/desatero-komunikace",
+   "title": "Desatero komunikace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/nabidka-z-fondu",
+   "title": "Nabídka z fondu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/organizace-spolky",
+   "title": "Organizace a spolky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/pohybove-znevyhodneni/sluzby",
+   "title": "Služby",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni",
+   "title": "Sluchově znevýhodnění",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/desatero-komunikace",
+   "title": "Desatero komunikace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/nabidka-z-fondu",
+   "title": "Nabídka z fondu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/organizace-spolky",
+   "title": "Organizace a spolky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/sluchove-znevyhodneni/sluzby",
+   "title": "Služby",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni",
+   "title": "Zrakově znevýhodnění",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/desatero-komunikace",
+   "title": "Desatero komunikace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/nabidka-z-fondu",
+   "title": "Nabídka z fondu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/organizace-spolky",
+   "title": "Organizace a spolky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihovna-bez-barier/zrakove-znevyhodneni/sluzby",
+   "title": "Služby",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy",
+   "title": "Knihy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci",
+   "title": "Dejme knihám další šanci",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/ctenari-ctenarum",
+   "title": "Čtenáři čtenářům",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/knihy-pro-knihovnu",
+   "title": "Knihy pro knihovnu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/knihy/dejme-kniham-dalsi-sanci/vymeny-vyprodeje",
+   "title": "Výměny a výprodeje",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/metropolitni-knihovna",
+   "title": "Metropolitní knihovna",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/meziknihovni-vypujcni-sluzba",
+   "title": "Meziknihovní výpůjční služba",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/obrazy",
+   "title": "Obrazy",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory",
+   "title": "Pro seniory",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/donaskova-sluzba-pro-seniory",
+   "title": "Donášková služba pro seniory",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/knihdokaps-ctecky-pro-seniory",
+   "title": "KnihDoKaps – čtečky pro seniory",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/pro-seniory/pomahame-s-chytrymi-technologiemi",
+   "title": "Pomáháme s chytrými technologiemi",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/ptejte-se-knihovny",
+   "title": "Ptejte se knihovny",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/reserse",
+   "title": "Rešerše",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni",
+   "title": "Specializovaná oddělení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka",
+   "title": "Artotéka",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/artoteka/pravidla-pujcovani",
+   "title": "Pravidla půjčování",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni",
+   "title": "Divadelní a filmové oddělení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/doporucujeme-na-internetu",
+   "title": "Doporučujeme na internetu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/dvd",
+   "title": "DVD",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/nabidka",
+   "title": "Nabídka",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadelni-filmove-oddeleni/rarity-ve-fondu",
+   "title": "Rarity ve fondu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek",
+   "title": "Divadlo Říše loutek",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/divadlo-rise-loutek/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni",
+   "title": "Hudební oddělení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/doporucujeme-na-internetu",
+   "title": "Doporučujeme na internetu",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/historie-hudebniho-oddeleni",
+   "title": "Historie hudebního oddělení",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/hudebni-e-zdroje",
+   "title": "Hudební e-zdroje",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/opery-balety-noty",
+   "title": "Opery, balety, noty",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/prehravace-cd-dvd",
+   "title": "Přehrávače CD a DVD",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/hudebni-oddeleni/ukulele-domu",
+   "title": "Ukulele domů",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/informacni-stredisko",
+   "title": "Informační středisko",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum",
+   "title": "Kulturní a vzdělávací centrum",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/kino-mkp",
+   "title": "Kino MKP",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/nabidka",
+   "title": "Nabídka",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/kulturni-vzdelavaci-centrum/porady",
+   "title": "Pořady",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio",
+   "title": "MKP Studio",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/mkp-studio/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace",
+   "title": "Oddělení digitalizace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/narodni-plan-obnovy-2025",
+   "title": "Národní plán obnovy 2025",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-digitalizace/podrobne-informace",
+   "title": "Podrobné informace",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb",
+   "title": "Oddělení mobilních služeb",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/historie",
+   "title": "Historie",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-mobilnich-sluzeb/podrobne",
+   "title": "Podrobně",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez",
+   "title": "Oddělení pro děti a mládež",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/oddeleni-pro-deti-mladez/novinky",
+   "title": "Novinky",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia",
+   "title": "Pragensia",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/digitalizovany-orientacni-plan-prahy-z-r-1938",
+   "title": "Digitalizovaný orientační plán Prahy z r. 1938",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/specializovana-oddeleni/pragensia/virtualni-mapova-sbirka",
+   "title": "Virtuální mapová sbírka",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/virtualni-realita",
+   "title": "Virtuální realita",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/about-library",
+   "title": "About the library",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/about-library/idiom",
+   "title": "Idiom",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/about-library/library-rules",
+   "title": "Library Rules",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/online-catalog",
+   "title": "Online catalog",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services",
+   "title": "Services",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/digitisation-demand",
+   "title": "Digitisation on demand",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/how-become-member",
+   "title": "How to become a member",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/how-become-member/online-membership",
+   "title": "Online membership",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/how-become-member/physical-membership",
+   "title": "Physical membership",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/library-card",
+   "title": "Library card",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/library-card/physical-card",
+   "title": "Physical card",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/library-card/virtual-library-card",
+   "title": "Virtual library card",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/library-members",
+   "title": "For library members",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/personal-data-protection",
+   "title": "Personal data protection",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/pricelist",
+   "title": "Pricelist",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/public-internet",
+   "title": "Public internet",
+   "priority": 1
+  },
+  {
+   "cat": "lang_switch",
+   "cat_label": "Přepínač jazyka EN vede na 404",
+   "href": "(přepínač jazyka EN)",
+   "page": "https://www.mlp.cz/en/services/remote-access-database",
+   "title": "Remote access database",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/carver-raymond/1212424",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/cechov-anton-pavlovic/1177217",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/hemingway-ernest/1169466",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/723",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/725",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/727",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/729",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/731",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/733",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/735",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "//OREL/katalog/osoba/spacek-viktor/1448672",
+   "page": "https://www.mlp.cz/cz/akce/tvurci-psani-s-viktorem-spackem-ii-obsazeno/9861",
+   "title": "Tvůrčí psaní s Viktorem Špačkem II: obsazeno",
+   "priority": 1
+  },
+  {
+   "cat": "malformed",
+   "cat_label": "Chybně zapsaný odkaz",
+   "href": "/o-knihovne/sluzby/specializovana-oddeleni/artoteka/,které",
+   "page": "https://www.mlp.cz/cz/pobocky/petriny",
+   "title": "Petřiny",
+   "priority": 1
+  },
+  {
+   "cat": "old_domain",
+   "cat_label": "Odkaz na starý / testovací web knihovny",
+   "href": "http://l.mlp.cz/pressreader",
+   "page": "https://www.mlp.cz/cz/novinky/pressreader-nove-dostupny-i-z-domova",
+   "title": "PressReader nově dostupný i z domova",
+   "priority": 1
+  },
+  {
+   "cat": "old_domain",
+   "cat_label": "Odkaz na starý / testovací web knihovny",
+   "href": "http://l.mlp.cz/pressreader",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/databaze-na-pobockach",
+   "title": "Databáze na pobočkách",
+   "priority": 1
+  },
+  {
+   "cat": "old_domain",
+   "cat_label": "Odkaz na starý / testovací web knihovny",
+   "href": "http://l.mlp.cz/pressreader",
+   "page": "https://www.mlp.cz/cz/o-knihovne/sluzby/e-zdroje/veda-noviny-casopisy",
+   "title": "Věda, noviny, časopisy",
+   "priority": 1
+  }
+ ],
+ "new": [],
+ "new_searched": false
+}

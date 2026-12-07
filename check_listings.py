@@ -6,7 +6,23 @@ from bs4 import BeautifulSoup
 from crawler import polite_get
 
 D = sys.argv[1] if len(sys.argv) > 1 else "data"
-links = json.load(open(f"{D}/akce_links.json"))
+def collect_links():
+    """Links to filtered event listings (any page region) -> {url: [[page, text], ...]}."""
+    from collections import defaultdict
+    from crawler import normalize
+    c = defaultdict(set)
+    for line in open(f"{D}/pages.jsonl"):
+        p = json.loads(line)
+        for x in p["links"]:
+            n = normalize(p.get("final") or p["url"], x["raw"]) if x["raw"] is not None else None
+            if n and urlsplit(n).hostname in ("www.mlp.cz", "mlp.cz") and "/akce" in urlsplit(n).path and urlsplit(n).query:
+                c[n].add((p["url"], x["text"]))
+    out = {k: sorted(v) for k, v in c.items()}
+    json.dump(out, open(f"{D}/akce_links.json", "w"), ensure_ascii=False, indent=1)
+    return out
+
+
+links = collect_links()
 try:
     out = json.load(open(f"{D}/listings.json"))
 except FileNotFoundError:
