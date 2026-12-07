@@ -2,3 +2,4 @@ data/crawl.log
 __pycache__/
 data/crawl.log
 data/external.log
+data/recheck.log
